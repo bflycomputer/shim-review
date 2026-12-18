@@ -473,9 +473,32 @@ A reasonable timeframe of waiting for a review can reach 2-3 months. Helping us 
 
 For newcomers, the applications labeled as [*easy to review*](https://github.com/rhboot/shim-review/issues?q=is%3Aopen+is%3Aissue+label%3A%22easy+to+review%22) are recommended to start the contribution process.
 *******************************************************************************
-Intend to review other application post-submission.
+@djgpp6, a member of our community, has helped review two submissions:
+
+https://github.com/rhboot/shim-review/issues/604#issuecomment-7829315043
+
+https://github.com/rhboot/shim-review/issues/603#issuecomment-7761111027 
 
 *******************************************************************************
 ### Add any additional information you think we may need to validate this shim signing application.
 *******************************************************************************
 N/A
+
+
+*******************************************************************************
+### AI-assisted submission declaration
+*******************************************************************************
+Did you use generative-AI tools to prepare any material in this submission?
+If yes, identify the tools and the material they assisted with.
+
+Confirm that a responsible human has reviewed and understands the entire
+submission; is responsible for its correctness, security, reproducibility,
+provenance, and license compliance; and will answer review questions directly.
+
+See [docs/ai-assisted-submissions.md](docs/ai-assisted-submissions.md) for the policy.
+*******************************************************************************
+Yes. I used OpenAI Codex and Claude Code to help look things up, answer questions, and find mistakes in my work.
+
+Everything for this submission, the README, and the dockerfile, I wrote by hand.
+
+I confirm that I have reviewed and understand the entire submission, am responsible for its correctness, security, reproducibility, provenance, and license compliance. All review questions will be answered directly by me.
